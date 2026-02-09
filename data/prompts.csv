@@ -1,0 +1,6 @@
+slug,title,prompt
+support_email,Support email,"Write a {tone} reply to {customer_name} about {issue}. Keep it under {word_count} words and include one clear next step."
+bug_triage,Bug triage,"You are reviewing a bug report. Summarize the likely cause, missing evidence, and the first reproduction step. Bug text: {bug_report}"
+release_notes,Release notes,"Turn these commits into release notes for {audience}. Group changes into Added, Fixed, and Changed. Avoid marketing fluff. Commits: {commit_list}"
+policy_check,Policy check,"Read the draft policy below and flag contradictions, vague wording, and places where an owner is missing. Draft: {policy_text}"
+meeting_followup,Meeting follow-up,"Create a short follow-up email for {team_name}. Mention decisions, open questions, and owners. Notes: {meeting_notes}"
