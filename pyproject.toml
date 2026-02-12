@@ -1,0 +1,11 @@
+[project]
+name = "prompt-lens"
+version = "0.1.0"
+description = "Small prompt inspection helpers with an approximate regex tokenizer"
+readme = "README.md"
+requires-python = ">=3.9"
+authors = [{ name = "marnix" }]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
